@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environment
+venv/
+.venv/
+
+# Dataset (Food-101 ~5GB)
+data/food-101/
+
+# Database
+data/*.db
+data/*.sqlite
+
+# Model checkpoints & training artifacts
+model/checkpoints/
+!model/checkpoints/.gitkeep
+
+# Uploaded images
+data/uploads/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.docker/
+
+# Environment
+.env

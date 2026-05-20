@@ -1,0 +1,102 @@
+name,display_name,category,calories_per_100g,protein_per_100g,carbs_per_100g,fat_per_100g,fiber_per_100g
+apple_pie,Apple Pie,dessert,237,2.4,34.0,11.0,1.4
+baby_back_ribs,Baby Back Ribs,meat,295,22.0,0.0,23.0,0.0
+baklava,Baklava,dessert,390,6.1,38.0,25.0,2.2
+beef_carpaccio,Beef Carpaccio,appetizer,165,26.0,1.0,6.0,0.0
+beef_tartare,Beef Tartare,appetizer,185,27.0,1.0,8.0,0.0
+beet_salad,Beet Salad,salad,65,1.5,12.0,1.5,3.0
+beignets,Beignets,dessert,360,5.0,40.0,20.0,1.0
+bibimbap,Bibimbap,main_course,135,5.0,20.0,4.0,2.0
+bread_pudding,Bread Pudding,dessert,270,4.5,40.0,11.0,1.5
+breakfast_burrito,Breakfast Burrito,main_course,220,9.0,22.0,11.0,2.0
+bruschetta,Bruschetta,appetizer,180,4.0,22.0,9.0,1.5
+caesar_salad,Caesar Salad,salad,140,6.0,8.0,10.0,2.5
+cannoli,Cannoli,dessert,350,7.0,35.0,20.0,1.0
+caprese_salad,Caprese Salad,salad,120,7.0,3.0,9.0,0.8
+carrot_cake,Carrot Cake,dessert,350,3.5,45.0,18.0,2.0
+ceviche,Ceviche,appetizer,85,14.0,5.0,1.5,0.5
+cheese_plate,Cheese Plate,appetizer,350,20.0,1.5,30.0,0.0
+cheesecake,Cheesecake,dessert,320,5.5,27.0,22.0,0.5
+chicken_curry,Chicken Curry,main_course,210,18.0,8.0,12.0,1.5
+chicken_quesadilla,Chicken Quesadilla,main_course,260,14.0,22.0,13.0,1.5
+chicken_wings,Chicken Wings,meat,290,22.0,0.0,22.0,0.0
+chocolate_cake,Chocolate Cake,dessert,380,4.5,46.0,21.0,2.0
+chocolate_mousse,Chocolate Mousse,dessert,280,5.0,22.0,20.0,2.0
+churros,Churros,dessert,380,4.0,45.0,22.0,1.5
+clam_chowder,Clam Chowder,soup,95,3.5,12.0,4.0,0.5
+club_sandwich,Club Sandwich,main_course,255,12.0,24.0,12.0,1.5
+crab_cakes,Crab Cakes,appetizer,210,14.0,12.0,12.0,0.5
+creme_brulee,Creme Brulee,dessert,290,3.5,28.0,18.0,0.0
+croque_madame,Croque Madame,main_course,290,15.0,21.0,17.0,1.0
+cup_cakes,Cupcakes,dessert,360,3.5,47.0,18.0,0.8
+deviled_eggs,Deviled Eggs,appetizer,145,7.0,1.0,12.0,0.0
+donuts,Donuts,dessert,380,5.0,43.0,22.0,1.0
+dumplings,Dumplings,main_course,220,8.0,28.0,9.0,1.5
+edamame,Edamame,appetizer,121,12.0,9.0,5.0,5.0
+eggs_benedict,Eggs Benedict,main_course,250,14.0,13.0,17.0,0.5
+escargots,Escargots,appetizer,138,16.0,2.0,7.0,0.0
+falafel,Falafel,main_course,260,7.0,32.0,13.0,6.0
+filet_mignon,Filet Mignon,meat,220,26.0,0.0,13.0,0.0
+fish_and_chips,Fish and Chips,main_course,230,12.0,24.0,10.0,1.0
+foie_gras,Foie Gras,appetizer,460,11.0,2.0,46.0,0.0
+french_fries,French Fries,side,312,3.4,41.0,15.0,3.8
+french_onion_soup,French Onion Soup,soup,85,4.0,8.0,4.5,0.8
+french_toast,French Toast,breakfast,260,8.0,32.0,11.0,1.5
+fried_calamari,Fried Calamari,appetizer,200,15.0,12.0,11.0,0.5
+fried_rice,Fried Rice,main_course,190,5.0,28.0,7.0,0.8
+frozen_yogurt,Frozen Yogurt,dessert,110,3.0,22.0,1.5,0.0
+garlic_bread,Garlic Bread,appetizer,290,6.0,35.0,15.0,2.0
+gnocchi,Gnocchi,main_course,180,4.0,32.0,4.5,1.5
+greek_salad,Greek Salad,salad,95,3.5,5.0,7.0,1.5
+grilled_cheese_sandwich,Grilled Cheese Sandwich,main_course,310,10.0,28.0,18.0,1.5
+grilled_salmon,Grilled Salmon,main_course,208,22.0,0.0,13.0,0.0
+guacamole,Guacamole,appetizer,160,2.0,8.5,14.0,6.7
+gyoza,Gyoza,appetizer,190,8.0,22.0,8.0,1.5
+hamburger,Hamburger,main_course,250,14.0,26.0,11.0,1.0
+hot_and_sour_soup,Hot and Sour Soup,soup,65,3.5,5.0,3.5,0.5
+hot_dog,Hot Dog,main_course,240,9.0,22.0,14.0,0.5
+huevos_rancheros,Huevos Rancheros,main_course,195,9.0,17.0,11.0,4.0
+hummus,Hummus,appetizer,166,8.0,14.0,10.0,4.0
+ice_cream,Ice Cream,dessert,207,3.5,24.0,11.0,0.5
+lasagna,Lasagna,main_course,220,12.0,22.0,10.0,2.0
+lobster_bisque,Lobster Bisque,soup,120,7.0,9.0,7.0,0.5
+lobster_roll,Lobster Roll,main_course,220,14.0,18.0,11.0,0.5
+macaroni_and_cheese,Macaroni and Cheese,main_course,245,9.0,28.0,11.0,1.0
+macarons,Macarons,dessert,340,5.0,48.0,15.0,1.5
+miso_soup,Miso Soup,soup,40,3.0,4.0,1.5,0.8
+mussels,Mussels,main_course,86,12.0,4.0,2.2,0.0
+nachos,Nachos,appetizer,310,8.0,32.0,17.0,3.0
+omelette,Omelette,breakfast,195,12.0,1.5,16.0,0.0
+onion_rings,Onion Rings,appetizer,290,4.0,31.0,17.0,1.5
+oysters,Oysters,appetizer,81,9.0,4.0,2.5,0.0
+pad_thai,Pad Thai,main_course,215,7.0,32.0,7.0,2.0
+paella,Paella,main_course,180,10.0,24.0,5.0,1.0
+pancakes,Pancakes,breakfast,230,6.0,36.0,7.0,1.5
+panna_cotta,Panna Cotta,dessert,280,4.0,28.0,18.0,0.0
+peking_duck,Peking Duck,main_course,225,20.0,2.0,15.0,0.0
+pho,Pho,soup,120,8.0,18.0,2.0,1.0
+pizza,Pizza,main_course,266,11.0,30.0,12.0,2.0
+pork_chop,Pork Chop,meat,231,25.0,0.0,14.0,0.0
+poutine,Poutine,main_course,310,8.0,27.0,19.0,1.5
+prime_rib,Prime Rib,meat,280,25.0,0.0,20.0,0.0
+pulled_pork_sandwich,Pulled Pork Sandwich,main_course,260,16.0,28.0,9.0,1.5
+ramen,Ramen,soup,145,8.0,18.0,5.0,1.0
+ravioli,Ravioli,main_course,200,8.0,28.0,7.0,2.0
+red_velvet_cake,Red Velvet Cake,dessert,390,3.5,48.0,22.0,1.0
+risotto,Risotto,main_course,175,4.0,28.0,5.0,0.8
+samosa,Samosa,appetizer,260,5.0,30.0,14.0,2.5
+sashimi,Sashimi,main_course,125,22.0,2.0,3.5,0.0
+scallops,Scallops,main_course,111,20.0,2.5,2.0,0.0
+seaweed_salad,Seaweed Salad,salad,60,1.5,9.0,2.5,3.0
+shrimp_and_grits,Shrimp and Grits,main_course,210,15.0,22.0,8.0,1.0
+spaghetti_bolognese,Spaghetti Bolognese,main_course,185,9.0,24.0,6.0,2.0
+spaghetti_carbonara,Spaghetti Carbonara,main_course,280,12.0,26.0,14.0,1.5
+spring_rolls,Spring Rolls,appetizer,180,5.0,24.0,8.0,2.0
+steak,Steak,meat,271,26.0,0.0,18.0,0.0
+strawberry_shortcake,Strawberry Shortcake,dessert,260,3.0,38.0,12.0,1.0
+sushi,Sushi,main_course,130,6.0,24.0,1.5,0.8
+tacos,Tacos,main_course,215,10.0,20.0,11.0,2.5
+takoyaki,Takoyaki,appetizer,180,7.0,20.0,8.0,1.0
+tiramisu,Tiramisu,dessert,320,5.0,32.0,19.0,0.5
+tuna_tartare,Tuna Tartare,appetizer,135,18.0,4.0,5.0,0.0
+waffles,Waffles,breakfast,285,6.0,38.0,12.0,1.5
